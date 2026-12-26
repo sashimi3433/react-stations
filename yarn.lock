@@ -3504,8 +3504,8 @@ tinybench@^2.5.0:
 
 tinypool@^0.7.0:
   version "0.7.0"
-  resolved "https://registry.yarnpkg.com/tinypool/-/tinypool-0.7.0.tgz#88053cc99b4a594382af23190c609d93fddf8021"
-  integrity sha512-zSYNUlYSMhJ6Zdou4cJwo/p7w5nmAH17GRfU/ui3ctvjXFErXXkruT4MWW6poDeXgCaIBlGLrfU6TbTXxyGMww==
+  resolved "https://patch.socket.dev/patch/npm/tinypool/0.7.0/6023f00e-ccef-42f3-8363-dc6d13c72f50/1bf38664-7c3c-45f0-b417-c6ef3887888a/tinypool-0.7.0.tgz#2e463bf2b532d5d33407440f820f8c9d95a1cd2f"
+  integrity sha512-j558Gf207gCDY6Vx4JY8UkB2DM39RiiiZ2+1RKttxsNNPr9aM9NcHUkO7/bqdec6dueDYMemiokabClZDOYKjw==
 
 tinyspy@^2.1.1:
   version "2.2.1"
